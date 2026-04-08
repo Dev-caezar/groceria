@@ -1,0 +1,46 @@
+header {
+  width: 100%;
+  height: 10vh;
+  /* background-color: white; */
+  display: flex;
+  /* gap:20px; */
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  img {
+    width: 200px;
+    height: 50px;
+  }
+}
+
+.holder {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  /* background-color: gray; */
+}
+.store {
+  width: 80px;
+}
+.input-holder {
+  display: flex;
+}
+
+input {
+  width: 500px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  outline: none;
+  border: none;
+  padding: 10px;
+}
+
+.reg {
+  background-color: orangered;
+}
+.search {
+  background-color: orangered;
+  width: 70px;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+}

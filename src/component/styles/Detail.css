@@ -1,0 +1,95 @@
+.detail-con{
+   width:100%;
+   height:100vh; 
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   background-color: rgb(255, 255, 255);
+}
+.comp-container{
+ width:90%;
+   height:90%;
+   /* background-color: rgb(169, 210, 73); */
+   display: flex;
+   flex-direction: column;
+   border-radius: 20px;
+}
+.detail-holder{
+  
+ width:100%;
+   height:100%;
+   /* background-color: lightskyblue; */
+   display: flex;
+   
+   /* flex-direction: column; */
+}
+.right{
+    width:50%;
+    height:100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+img{
+    width:100%;
+    height:100%;
+    object-fit: contain;
+}
+.left{
+    width:50%;
+    height:100%; 
+    background-color: rgb(247, 248, 250);
+    display: flex;
+    flex-direction: column;
+    padding:10px;
+gap:10px;
+}
+.left p{
+    color:grey;
+}
+.UP{
+height:40%;
+display: flex;
+flex-direction: column;
+gap:30px;
+
+}
+.MIDDLE{
+height:60%;
+display: flex;
+flex-direction: column;
+gap:20px;
+/* background-color: red; */
+}
+.DOWN{
+height:10%;
+display: flex;
+justify-content: space-evenly;
+}
+.sel-con{
+    display: flex;
+    gap:20px;
+}
+.sel-con select{
+    width:50px;
+}
+
+.add{
+width: 170px;
+height:50px;
+border-radius: 0px;
+background-color: rgb(30, 201, 73);
+}
+h3{
+    color:rgb(218, 31, 31),
+
+
+}
+span{
+    font-size: 30px;
+}
+select{
+    width:150px;
+    height:50px;
+}
