@@ -1,10 +1,15 @@
 import React from "react";
 import "./styles/Button.css";
 
-const Button = ({ text, styling, className }) => {
+const Button = ({ text, styling, className, onClick, style, onMouseEnter }) => {
   return (
     <div>
-      <button className={`button ${styling} ${className || ""}`}>
+      <button
+        style={style}
+        className={`button ${styling} ${className || ""}`}
+        onClick={onClick}
+        onMouseEnter={onMouseEnter}
+      >
         {text}
       </button>
     </div>
